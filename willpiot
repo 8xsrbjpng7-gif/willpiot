@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will Piot | Professional Profile</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --font-inter: 'Inter', sans-serif;
+        }
+        body {
+            font-family: var(--font-inter);
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4b5563; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6b7280;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // All accent colors changed to white for the B&W theme
+                        'primary-dark': '#ffffff', 
+                        'accent': '#ffffff', // Pure white for lines/accents
+                        'accent-light': '#cccccc', // Slight off-white for hover/border contrast
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-white antialiased scroll-smooth">
+
+    <!-- Header & Navigation --><header class="sticky top-0 z-50 bg-black shadow-xl border-b border-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-white">Will Piot</h1>
+            <nav class="hidden sm:block">
+                <ul class="flex space-x-6">
+                    <li><a href="#about" class="text-white hover:text-gray-400 font-medium transition duration-150">About</a></li>
+                    <li><a href="#documents" class="text-white hover:text-gray-400 font-medium transition duration-150">Documents</a></li>
+                    <li><a href="#experience" class="text-white hover:text-gray-400 font-medium transition duration-150">Experience</a></li>
+                    <li><a href="#skills" class="text-white hover:text-gray-400 font-medium transition duration-150">Skills</a></li>
+                    <li><a href="#analysis" class="text-white hover:text-gray-400 font-medium transition duration-150">Analysis</a></li> <!-- NEW LINK --><li><a href="#honors" class="text-white hover:text-gray-400 font-medium transition duration-150">Honors</a></li>
+                    <li><a href="#contact" class="text-white hover:text-gray-400 font-medium transition duration-150">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="sm:hidden text-white hover:text-gray-400 focus:outline-none">
+                <!-- Hamburger Icon (simple placeholder for mobile nav) --><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper --><main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+        <!-- Hero Section --><section class="text-center py-16 bg-gray-900 rounded-xl shadow-2xl mb-10 border border-white">
+            <!-- Placeholder Image/Avatar --><img src="https://placehold.co/128x128/000000/ffffff/png?text=WP" alt="Profile Avatar" class="w-32 h-32 rounded-full mx-auto mb-6 object-cover border-4 border-white shadow-lg">
+
+            <h2 class="text-4xl sm:text-5xl font-extrabold text-white mb-2">Will Piot</h2>
+            <p class="text-xl text-gray-300 mb-6">Financial Analysis & Modeling Specialist</p>
+            <a href="#contact" class="inline-block px-8 py-3 bg-white text-black font-semibold rounded-full shadow-lg transition duration-300 transform hover:scale-[1.02] border border-white hover:bg-gray-200">
+                Get In Touch
+            </a>
+        </section>
+
+        <!-- About Section --><section id="about" class="py-12">
+            <h2 class="text-3xl font-bold text-white mb-8 border-b-2 border-white pb-2">About Me</h2>
+            <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                <p class="text-lg leading-relaxed text-gray-300 mb-4">
+                    I’m a recent SMU Cox graduate with a BBA in Finance and a deep interest in how business, psychology, and technology intersect to improve lives. My story is rooted in growth — personal, spiritual, and professional. I’ve walked through recovery and come out with a strong sense of purpose: to live with integrity, help others grow, and create things that genuinely make life better.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300 mb-4">
+                    I’m drawn to work that combines analysis with impact — where numbers tell human stories, where discipline meets creativity, and where I can serve a bigger mission. Whether it’s finance, technology, or healthcare, I’m motivated by usefulness — by building or supporting systems that move people and organizations toward health, strength, and hope.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300">
+                    I value honesty, open-mindedness, and courage — and I bring those values into everything I do.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Documents Section --><section id="documents" class="py-12">
+            <h2 class="text-3xl font-bold text-white mb-8 border-b-2 border-white pb-2">Key Documents & Profile</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Resume Download Link --><a href="#" target="_blank" rel="noopener noreferrer" class="group bg-gray-900 p-6 rounded-xl shadow-lg border-2 border-white hover:bg-gray-800 transition duration-300 flex items-center space-x-4">
+                    <svg class="w-8 h-8 text-white group-hover:text-gray-400 transition duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white">Download Full Resume</h3>
+                        <p class="text-gray-400 text-sm">PDF (Opens in a new window)</p>
+                    </div>
+                </a>
+
+                <!-- Personality Profile Link --><a href="#" target="_blank" rel="noopener noreferrer" class="group bg-gray-900 p-6 rounded-xl shadow-lg border-2 border-white hover:bg-gray-800 transition duration-300 flex items-center space-x-4">
+                    <svg class="w-8 h-8 text-white group-hover:text-gray-400 transition duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M12 20.575a4 4 0 100-5.292m0 0V14.5M12 11.5v-1"></path></svg>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white">View Personality Profile</h3>
+                        <p class="text-gray-400 text-sm">Insights on character & working style</p>
+                    </div>
+                </a>
+            </div>
+            <p class="text-center text-sm text-gray-500 mt-6">
+                *Note: Please replace the '#' links in the code with the direct URLs to your hosted documents.*
+            </p>
+        </section>
+        
+        <!-- Experience Section --><section id="experience" class="py-12">
+            <h2 class="text-3xl font-bold text-white mb-8 border-b-2 border-white pb-2">Professional Experience (with ✨ Narrator)</h2>
+
+            <div class="space-y-8">
+
+                <!-- Job 1: International Investments Project --><div id="job1" class="bg-gray-900 p-6 rounded-xl shadow-lg border-l-4 border-white border border-gray-700">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-2">
+                        <h3 class="text-xl font-semibold text-white mb-2 sm:mb-0">International Investments Project — Student Analyst</h3>
+                        <button id="listen1" onclick="handleExperienceClick(1, this)" class="text-sm px-3 py-1 bg-white text-black font-medium rounded-full hover:bg-gray-200 transition duration-150 whitespace-nowrap">
+                            Listen Summary ✨
+                        </button>
+                    </div>
+                    <p class="text-white font-medium">Dallas, TX</p>
+                    <p class="text-sm text-gray-500 mb-3">April 2025 – May 2025</p>
+                    <ul id="job1-bullets" class="list-disc list-inside text-gray-300 space-y-2 ml-4">
+                        <li>Built a 13-asset portfolio model in Excel using Solver to map efficient frontiers and tangency portfolios.</li>
+                        <li>Demonstrated that unhedged global exposure increased the Sharpe ratio by 23%.</li>
+                        <li>Delivered investor-ready analysis and recommended long-horizon U.S. investors avoid FX hedging.</li>
+                    </ul>
+                </div>
+
+                <!-- Job 2: Investment Analysis & Portfolio Management --><div id="job2" class="bg-gray-900 p-6 rounded-xl shadow-lg border-l-4 border-white border border-gray-700">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-2">
+                        <h3 class="text-xl font-semibold text-white mb-2 sm:mb-0">Investment Analysis & Portfolio Management (Equity Research) — Student Analyst</h3>
+                        <button id="listen2" onclick="handleExperienceClick(2, this)" class="text-sm px-3 py-1 bg-white text-black font-medium rounded-full hover:bg-gray-200 transition duration-150 whitespace-nowrap">
+                            Listen Summary ✨
+                        </button>
+                    </div>
+                    <p class="text-white font-medium">Dallas, TX</p>
+                    <p class="text-sm text-gray-500 mb-3">January 2024 – April 2024</p>
+                    <ul id="job2-bullets" class="list-disc list-inside text-gray-300 space-y-2 ml-4">
+                        <li>Conducted a full equity research project on PepsiCo using Bloomberg and FactSet.</li>
+                        <li>Modeled risk/return, valuation, and ownership structure; decomposed total returns with CAPM.</li>
+                        <li>Benchmarked EV/EBITDA and P/E multiples vs. Coca-Cola and Keurig Dr Pepper, reconciling data discrepancies.</li>
+                        <li>Produced a 25-page investment memo and 12-month price target backed by earnings analysis and market sentiment.</li>
+                    </ul>
+                </div>
+
+                <!-- Job 3: Titus Industrial --><div id="job3" class="bg-gray-900 p-6 rounded-xl shadow-lg border-l-4 border-white border border-gray-700">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-2">
+                        <h3 class="text-xl font-semibold text-white mb-2 sm:mb-0">Titus Industrial — Finance, Accounting & Operations Intern</h3>
+                        <button id="listen3" onclick="handleExperienceClick(3, this)" class="text-sm px-3 py-1 bg-white text-black font-medium rounded-full hover:bg-gray-200 transition duration-150 whitespace-nowrap">
+                            Listen Summary ✨
+                        </button>
+                    </div>
+                    <p class="text-white font-medium">Dallas, TX</p>
+                    <p class="text-sm text-gray-500 mb-3">July 2019 – May 2020</p>
+                    <ul id="job3-bullets" class="list-disc list-inside text-gray-300 space-y-2 ml-4">
+                        <li>Consolidated global container shipment data into a unified tracking file.</li>
+                        <li>Helped migrate order tracking into NetSuite ERP, cutting manual processing time and reducing input errors.</li>
+                    </ul>
+                </div>
+
+                <!-- Job 4: SMU Barnes & Noble --><div id="job4" class="bg-gray-900 p-6 rounded-xl shadow-lg border-l-4 border-white border border-gray-700">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-2">
+                        <h3 class="text-xl font-semibold text-white mb-2 sm:mb-0">SMU Barnes & Noble — Bookseller</h3>
+                        <button id="listen4" onclick="handleExperienceClick(4, this)" class="text-sm px-3 py-1 bg-white text-black font-medium rounded-full hover:bg-gray-200 transition duration-150 whitespace-nowrap">
+                            Listen Summary ✨
+                        </button>
+                    </div>
+                    <p class="text-white font-medium">Dallas, TX</p>
+                    <p class="text-sm text-gray-500 mb-3">March 2022 – August 2022</p>
+                    <ul id="job4-bullets" class="list-disc list-inside text-gray-300 space-y-2 ml-4">
+                        <li>Managed daily operations, fulfilled online/in-person orders, and maintained inventory accuracy.</li>
+                        <li>Provided customer service and supported shipment and store organization.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section (UPDATED with LLM feature) --><section id="skills" class="py-12">
+            <h2 class="text-3xl font-bold text-white mb-8 border-b-2 border-white pb-2">Technical Skills & ✨ Detailer</h2>
+
+            <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                <h4 class="font-bold text-white text-xl mb-4">Core Technical Proficiencies (Click for Detailer ✨)</h4>
+                <div class="flex flex-wrap gap-3">
+                    <!-- Dynamic skill buttons calling the LLM --><button onclick="explainSkill('Bloomberg Terminal')" class="inline-block bg-gray-800 text-white text-sm px-3 py-1 rounded-full hover:bg-white hover:text-black transition duration-150">Bloomberg Terminal</button>
+                    <button onclick="explainSkill('FactSet')" class="inline-block bg-gray-800 text-white text-sm px-3 py-1 rounded-full hover:bg-white hover:text-black transition duration-150">FactSet</button>
+                    <button onclick="explainSkill('Microsoft Excel')" class="inline-block bg-gray-800 text-white text-sm px-3 py-1 rounded-full hover:bg-white hover:text-black transition duration-150">Microsoft Excel (Expert Certified)</button>
+                    <button onclick="explainSkill('NetSuite ERP')" class="inline-block bg-gray-800 text-white text-sm px-3 py-1 rounded-full hover:bg-white hover:text-black transition duration-150">NetSuite ERP</button>
+                    <button onclick="explainSkill('SQL')" class="inline-block bg-gray-800 text-white text-sm px-3 py-1 rounded-full hover:bg-white hover:text-black transition duration-150">SQL</button>
+                    <button onclick="explainSkill('Capital Asset Pricing Model (CAPM)')" class="inline-block bg-gray-800 text-white text-sm px-3 py-1 rounded-full hover:bg-white hover:text-black transition duration-150">CAPM</button>
+                    <button onclick="explainSkill('Enterprise Value to EBITDA')" class="inline-block bg-gray-800 text-white text-sm px-3 py-1 rounded-full hover:bg-white hover:text-black transition duration-150">EV/EBITDA</button>
+                    <button onclick="explainSkill('Sharpe Ratio')" class="inline-block bg-gray-800 text-white text-sm px-3 py-1 rounded-full hover:bg-white hover:text-black transition duration-150">Sharpe Ratio</button>
+                </div>
+                
+                <!-- Skill Explanation Result Area --><div id="skillResult" class="mt-6 p-4 border border-gray-600 rounded-lg hidden">
+                    <h5 class="text-lg font-semibold text-white mb-2">Skill Detailer Result:</h5>
+                    <p id="skillText" class="text-gray-300"></p>
+                    <p id="skillSources" class="text-xs text-gray-500 mt-3"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Role Alignment Analysis Section (NEW LLM feature) --><section id="analysis" class="py-12">
+            <h2 class="text-3xl font-bold text-white mb-8 border-b-2 border-white pb-2">✨ Role Alignment Analyst</h2>
+            <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                <p class="text-lg text-gray-300 mb-6">
+                    Paste a job description below and click "Analyze" to see a quick, AI-generated summary of how Will Piot's skills and experience align with the role.
+                </p>
+
+                <form id="analysisForm" class="space-y-4">
+                    <div>
+                        <label for="jobDescription" class="block text-sm font-medium text-white mb-1">Job Description Text</label>
+                        <textarea id="jobDescription" name="jobDescription" rows="8" class="w-full p-3 border border-white bg-black text-white rounded-lg focus:ring-white focus:border-white" placeholder="Paste the full job description here..." required></textarea>
+                    </div>
+                    <button type="submit" id="analyzeButton" class="w-full sm:w-auto px-6 py-3 bg-white hover:bg-gray-200 text-black font-semibold rounded-lg shadow-md transition duration-300">
+                        Analyze Alignment ✨
+                    </button>
+                    <!-- Loading Indicator --><div id="loadingIndicator" class="hidden text-white mt-4 flex items-center space-x-2">
+                        <svg class="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                        <span>Analyzing profile... this may take a moment.</span>
+                    </div>
+                </form>
+
+                <!-- Analysis Result Area --><div id="analysisResult" class="mt-8 p-6 border border-white rounded-lg hidden bg-gray-800">
+                    <h5 class="text-xl font-semibold text-white mb-3">Alignment Report</h5>
+                    <div id="analysisText" class="prose prose-invert text-gray-300"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Honors & Awards Section --><section id="honors" class="py-12">
+            <h2 class="text-3xl font-bold text-white mb-8 border-b-2 border-white pb-2">Honors & Awards</h2>
+            <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                <ul class="list-disc list-inside text-gray-300 space-y-3 ml-4">
+                    <li>SMU Distinguished Scholarship (2019–2023)</li>
+                    <li>Cox Business Direct Admission (2019)</li>
+                    <li>Eagle Scout, Boy Scouts of America (2015)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact Section --><section id="contact" class="py-12">
+            <h2 class="text-3xl font-bold text-white mb-8 border-b-2 border-white pb-2">Get In Touch</h2>
+
+            <div class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-700">
+                <p class="text-lg text-gray-300 mb-6">
+                    Have a project in mind or just want to chat about tech? Feel free to reach out.
+                </p>
+
+                <!-- Simple Contact Form Placeholder --><form id="contactForm" class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-white mb-1">Name</label>
+                        <input type="text" id="name" name="name" class="w-full p-3 border border-white bg-black text-white rounded-lg focus:ring-white focus:border-white" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-white mb-1">Email</label>
+                        <input type="email" id="email" name="email" class="w-full p-3 border border-white bg-black text-white rounded-lg focus:ring-white focus:border-white" required>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-white mb-1">Message</label>
+                        <textarea id="message" name="message" rows="4" class="w-full p-3 border border-white bg-black text-white rounded-lg focus:ring-white focus:border-white" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full sm:w-auto px-6 py-3 bg-white hover:bg-gray-200 text-black font-semibold rounded-lg shadow-md transition duration-300">
+                        Send Message
+                    </button>
+                    <!-- Success/Error Message Box --><div id="statusMessage" class="mt-4 p-3 rounded-lg hidden"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer --><footer class="bg-black text-white py-6 border-t border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:flex sm:justify-between sm:items-center">
+            <p class="text-sm text-gray-500">&copy; 2025 Will Piot. All rights reserved.</p>
+            <div class="flex justify-center sm:justify-end space-x-4 mt-3 sm:mt-0">
+                <!-- Social Links (Placeholder) --><a href="#" class="text-gray-500 hover:text-white transition duration-150">LinkedIn</a>
+                <a href="#" class="text-gray-500 hover:text-white transition duration-150">GitHub</a>
+                <a href="#" class="text-gray-500 hover:text-white transition duration-150">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- GEMINI API INTEGRATION LOGIC ---
+
+        const apiKey = ""; 
+        const GENERAL_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent";
+        
+        let currentAudio = null;
+
+        /**
+         * Utility function to convert base64 string to ArrayBuffer
+         */
+        function base64ToArrayBuffer(base64) {
+            const binaryString = atob(base64);
+            const len = binaryString.length;
+            const bytes = new Uint8Array(len);
+            for (let i = 0; i < len; i++) {
+                bytes[i] = binaryString.charCodeAt(i);
+            }
+            return bytes.buffer;
+        }
+
+        /**
+         * Utility function to convert PCM data (ArrayBuffer) to a playable WAV Blob
+         * @param {Int16Array} pcm16 - Signed 16-bit PCM audio data.
+         * @param {number} sampleRate - Sample rate (e.g., 24000).
+         * @returns {Blob} The WAV audio blob.
+         */
+        function pcmToWav(pcm16, sampleRate) {
+            const numChannels = 1;
+            const bytesPerSample = 2; // 16-bit PCM
+            const buffer = new ArrayBuffer(44 + pcm16.length * bytesPerSample);
+            const view = new DataView(buffer);
+            
+            function writeString(view, offset, string) {
+                for (let i = 0; i < string.length; i++) {
+                    view.setUint8(offset + i, string.charCodeAt(i));
+                }
+            }
+
+            // RIFF chunk
+            writeString(view, 0, 'RIFF');
+            view.setUint32(4, 36 + pcm16.length * bytesPerSample, true);
+            writeString(view, 8, 'WAVE');
+            
+            // FMT sub-chunk
+            writeString(view, 12, 'fmt ');
+            view.setUint32(16, 16, true); // Sub-chunk size
+            view.setUint16(20, 1, true);  // Audio format (1=PCM)
+            view.setUint16(22, numChannels, true);
+            view.setUint32(24, sampleRate, true);
+            view.setUint32(28, sampleRate * numChannels * bytesPerSample, true); // Byte rate
+            view.setUint16(32, numChannels * bytesPerSample, true); // Block align
+            view.setUint16(34, bytesPerSample * 8, true); // Bits per sample
+            
+            // DATA sub-chunk
+            writeString(view, 36, 'data');
+            view.setUint32(40, pcm16.length * bytesPerSample, true); // Data size
+
+            // Write the PCM data
+            let offset = 44;
+            for (let i = 0; i < pcm16.length; i++, offset += bytesPerSample) {
+                view.setInt16(offset, pcm16[i], true); 
+            }
+
+            return new Blob([view], { type: 'audio/wav' });
+        }
+        
+        /**
+         * Generic function to call the Gemini API with exponential backoff.
+         */
+        async function geminiApiCall(payload, api_url, maxRetries = 3) {
+            for (let i = 0; i < maxRetries; i++) {
+                try {
+                    const response = await fetch(`${api_url}?key=${apiKey}`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.status === 429 && i < maxRetries - 1) {
+                        const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue;
+                    }
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+
+                    return response.json();
+
+                } catch (error) {
+                    if (i === maxRetries - 1) {
+                        console.error("Gemini API call failed after max retries:", error);
+                        throw new Error("Failed to connect to the service.");
+                    }
+                    const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                }
+            }
+        }
+
+        /**
+         * Feature 3: Experience Narrator (Uses Gemini TTS)
+         * Generates audio for a given text and plays it.
+         */
+        async function generateAndPlayAudio(text, buttonElement) {
+            const TTS_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent";
+            const originalText = 'Listen Summary ✨';
+            
+            if (currentAudio) {
+                if (!currentAudio.paused) {
+                    currentAudio.pause();
+                    buttonElement.innerHTML = originalText;
+                    currentAudio = null;
+                    return; // Stop the function here if it was playing
+                }
+                currentAudio = null; // Clear if it was paused
+            }
+
+            buttonElement.disabled = true;
+            buttonElement.innerHTML = 'Loading Audio...';
+            
+            // Prepend a short instructional phrase for better TTS quality
+            const ttsPrompt = `Here is the summary of this experience: ${text}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: ttsPrompt }] }],
+                generationConfig: {
+                    responseModalities: ["AUDIO"],
+                    speechConfig: {
+                        voiceConfig: { prebuiltVoiceConfig: { voiceName: "Charon" } } 
+                    }
+                },
+                model: "gemini-2.5-flash-preview-tts"
+            };
+
+            try {
+                const result = await geminiApiCall(payload, TTS_API_URL);
+                const part = result?.candidates?.[0]?.content?.parts?.[0];
+                const audioData = part?.inlineData?.data;
+                const mimeType = part?.inlineData?.mimeType;
+
+                if (audioData && mimeType && mimeType.startsWith("audio/L16")) {
+                    const match = mimeType.match(/rate=(\d+)/);
+                    const sampleRate = match ? parseInt(match[1], 10) : 24000;
+
+                    const pcmData = base64ToArrayBuffer(audioData);
+                    const pcm16 = new Int16Array(pcmData);
+                    
+                    const wavBlob = pcmToWav(pcm16, sampleRate);
+                    const audioUrl = URL.createObjectURL(wavBlob);
+
+                    currentAudio = new Audio(audioUrl);
+                    
+                    buttonElement.innerHTML = 'Playing... ⏸️';
+
+                    currentAudio.play();
+
+                    currentAudio.onended = () => {
+                        buttonElement.disabled = false;
+                        buttonElement.innerHTML = originalText;
+                        URL.revokeObjectURL(audioUrl); 
+                        currentAudio = null;
+                    };
+
+                } else {
+                    throw new Error("Invalid or missing audio data.");
+                }
+
+            } catch (error) {
+                console.error("TTS Generation Error:", error);
+                buttonElement.innerHTML = `Error 🚫`;
+                
+                setTimeout(() => {
+                    buttonElement.disabled = false;
+                    buttonElement.innerHTML = originalText;
+                }, 3000);
+            }
+        }
+
+        /**
+         * Helper function to extract text from bullet points and call TTS.
+         */
+        function handleExperienceClick(jobId, buttonElement) {
+            const ulElement = document.getElementById(`job${jobId}-bullets`);
+            if (!ulElement) {
+                console.error(`UL element for job${jobId} not found.`);
+                return;
+            }
+
+            // Concatenate all list item texts into a single string
+            let text = "";
+            ulElement.querySelectorAll('li').forEach((li, index) => {
+                // Formatting for better TTS reading
+                text += `Point ${index + 1}: ${li.textContent}. `; 
+            });
+
+            generateAndPlayAudio(text, buttonElement);
+        }
+
+        /**
+         * Generates the structured profile text for the LLM to use as context.
+         */
+        function getProfileText() {
+            return `
+Will Piot Professional Profile Summary:
+- Education: BBA in Finance (SMU Cox).
+- Core Values: Integrity, honesty, open-mindedness, courage, usefulness, and focus on growth.
+- Experience 1 (Intl Investments): Built 13-asset portfolio model (Excel/Solver), mapped efficient frontiers, demonstrated 23% Sharpe ratio increase from unhedged global exposure, recommended avoiding FX hedging.
+- Experience 2 (Equity Research): Full equity research on PepsiCo (25-page memo, 12-month price target). Modeled risk/return, valuation (CAPM, EV/EBITDA, P/E multiples), reconciled data discrepancies (Bloomberg/FactSet).
+- Experience 3 (Intern): Consolidated shipment data, assisted migration to NetSuite ERP, cutting manual processing.
+- Technical Skills: Bloomberg Terminal, FactSet, Microsoft Excel (Expert Certified), NetSuite ERP, SQL.
+- Honors: SMU Distinguished Scholarship, Cox Business Direct Admission, Eagle Scout.
+`;
+        }
+
+        /**
+         * Feature 1: Skills Explainer (Uses Gemini with Google Search)
+         */
+        async function explainSkill(skillName) {
+            const resultBox = document.getElementById('skillResult');
+            const resultText = document.getElementById('skillText');
+            const resultSources = document.getElementById('skillSources');
+            resultBox.classList.remove('hidden');
+            resultText.innerHTML = `Loading definition for <strong>${skillName}</strong>...`;
+            resultSources.innerHTML = '';
+
+            const systemPrompt = "You are a concise financial expert. Provide a very brief, single-paragraph definition and high-level context for the requested term. Use Markdown for formatting.";
+            const userQuery = `Define and explain the importance of the financial/technical term: ${skillName}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                tools: [{ "google_search": {} }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            try {
+                const result = await geminiApiCall(payload, GENERAL_API_URL);
+                const candidate = result.candidates?.[0];
+
+                if (candidate && candidate.content?.parts?.[0]?.text) {
+                    const text = candidate.content.parts[0].text;
+                    let sources = [];
+                    const groundingMetadata = candidate.groundingMetadata;
+
+                    if (groundingMetadata && groundingMetadata.groundingAttributions) {
+                        sources = groundingMetadata.groundingAttributions
+                            .map(attribution => ({
+                                uri: attribution.web?.uri,
+                                title: attribution.web?.title,
+                            }))
+                            .filter(source => source.uri && source.title);
+                    }
+                    
+                    resultText.innerHTML = `<strong>${skillName}</strong>: ${text}`;
+                    if (sources.length > 0) {
+                        resultSources.innerHTML = 'Sources: ' + sources.map(s => `<a href="${s.uri}" target="_blank" class="underline text-gray-400 hover:text-white">${s.title.substring(0, 50)}...</a>`).join(' | ');
+                    } else {
+                         resultSources.innerHTML = 'No external sources found.';
+                    }
+
+                } else {
+                    resultText.textContent = `Error: Could not retrieve detailed information for ${skillName}.`;
+                }
+
+            } catch (error) {
+                resultText.textContent = `Error: ${error.message}`;
+            }
+        }
+
+        /**
+         * Feature 2: Role Alignment Analyst (Uses Gemini for structured analysis)
+         */
+        document.getElementById('analysisForm').addEventListener('submit', async function(event) {
+            event.preventDefault();
+            
+            const jobDescription = document.getElementById('jobDescription').value;
+            const analysisResult = document.getElementById('analysisResult');
+            const analysisText = document.getElementById('analysisText');
+            const loadingIndicator = document.getElementById('loadingIndicator');
+            const analyzeButton = document.getElementById('analyzeButton');
+
+            if (!jobDescription) return;
+
+            analysisResult.classList.add('hidden');
+            loadingIndicator.classList.remove('hidden');
+            analyzeButton.disabled = true;
+
+            const profileContext = getProfileText();
+            const systemPrompt = `You are a professional HR Analyst. Your task is to analyze the provided candidate profile against a given job description. Provide a concise, clear report in Markdown format under three headings: "Key Alignment (3-4 bullet points)", "Relevant Experience Highlights", and "Suggested Talking Points for Interview". Do not use external tools. The candidate profile is:\n\n${profileContext}`;
+            
+            const userQuery = `Analyze the candidate profile against this Job Description:\n\n${jobDescription}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            try {
+                const result = await geminiApiCall(payload, GENERAL_API_URL);
+                const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                if (text) {
+                    analysisText.innerHTML = marked.parse(text); 
+                    analysisResult.classList.remove('hidden');
+                } else {
+                    analysisText.innerHTML = "<p class='text-red-400'>Analysis failed. Could not generate report.</p>";
+                    analysisResult.classList.remove('hidden');
+                }
+
+            } catch (error) {
+                analysisText.innerHTML = `<p class='text-red-400'>Analysis failed: ${error.message}</p>`;
+                analysisResult.classList.remove('hidden');
+            } finally {
+                loadingIndicator.classList.add('hidden');
+                analyzeButton.disabled = false;
+            }
+        });
+
+
+        // Fallback for contact form simulation (existing code)
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const form = event.target;
+            const statusMessage = document.getElementById('statusMessage');
+
+            const name = form.elements['name'].value;
+
+            statusMessage.classList.remove('hidden', 'bg-red-100', 'text-red-700');
+            statusMessage.classList.add('bg-gray-700', 'text-white'); 
+            statusMessage.textContent = `Thank you, ${name}! Your message has been noted. (Form submission simulated)`;
+            
+            form.reset();
+        });
+
+        // Dummy marked.parse function for HTML preview environment
+        function marked() {}
+        marked.parse = function(markdown) {
+            // Simple markdown to HTML conversion for preview clarity
+            let html = markdown
+                .replace(/^### (.*$)/gim, '<h3>$1</h3>') // H3
+                .replace(/^## (.*$)/gim, '<h2>$1</h2>') // H2
+                .replace(/^# (.*$)/gim, '<h1>$1</h1>') // H1
+                .replace(/\*\*(.*?)\*\*/gim, '<strong>$1</strong>') // Bold
+                .replace(/\*(.*?)\*/gim, '<em>$1</em>') // Italic
+                .replace(/^- (.*$)/gim, '<ul><li>$1</li></ul>') // Unordered lists
+                .replace(/```/gim, '') // Remove code fences
+                .replace(/\n/gim, '<br>'); // Newlines
+
+            // Cleanup for adjacent <ul> tags that marked.js would normally handle
+            while(html.includes('</ul><br><ul>')) {
+                html = html.replace('</ul><br><ul>', '');
+            }
+            return html;
+        };
+
+    </script>
+</body>
+</html>
